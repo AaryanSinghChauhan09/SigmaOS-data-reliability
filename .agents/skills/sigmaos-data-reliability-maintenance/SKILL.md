@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-reliability-maintenance
-description: Maintain SigmaOS-data-reliability (system): data reliability model.
+description: "Maintain SigmaOS-data-reliability (system): data reliability model."
 ---
 
 # SigmaOS-data-reliability Maintenance & Parity Skill
