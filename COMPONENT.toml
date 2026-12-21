@@ -7,7 +7,7 @@ description = "data reliability model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-data-reliability"]
 depends_on = []
 
 [maturity]
