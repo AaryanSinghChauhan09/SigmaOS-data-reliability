@@ -4,7 +4,7 @@ data reliability model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-reliability`
 - **Maturity:** Implemented
 - **Language:** rust
 
